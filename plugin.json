@@ -1,0 +1,18 @@
+{
+  "name": "dsh-subagent",
+  "displayName": "DSH Subagent (DeepSeek Harness)",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "description": "Use the local DeepSeek Harness (dsh --profile headless) CLI as an isolated, sandboxed subagent and skill across Antigravity, Codex, and DeepSeek Harness on Windows.",
+  "author": {
+    "name": "minyun-code (wei)",
+    "url": "https://github.com/minyun-code"
+  },
+  "homepage": "https://github.com/minyun-code/dsh-subagent#readme",
+  "repository": "https://github.com/minyun-code/dsh-subagent",
+  "suggestedPrompts": [
+    "让 dsh-subagent 以只读模式分析当前项目架构并给出两套中文重构方案对比",
+    "让 dsh-subagent 独立审查这段核心逻辑，作为第二意见补充潜在边界风险",
+    "把这部分定向代码修改任务委派给 dsh-subagent 在当前工作区实现"
+  ]
+}
